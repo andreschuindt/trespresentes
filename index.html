@@ -241,6 +241,12 @@
       .insights-popup__later{width:100%}
     }
   </style>
+<style id="care-journey-design">
+.care-journey{background:radial-gradient(ellipse at 50% 0%,#fff0d0 0%,transparent 48%),#fffdf8}
+.care-heading{text-align:center;max-width:850px;margin:0 auto 46px}.care-heading .label{color:#785c36;letter-spacing:.2em}.care-heading h2{font:500 clamp(38px,5.5vw,76px)/1.02 var(--serif);letter-spacing:-.045em;margin:18px 0;color:var(--plum)}.care-heading h2 em{font-style:normal;color:#795285}.care-heading p{max-width:650px;margin:auto;color:var(--muted);font-size:17px;line-height:1.7}
+.care-journey .journey-grid{gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.care-journey .step-card{display:flex;flex-direction:column;min-width:0;padding:30px;border:1px solid #e9d9bd;border-radius:28px;background:#fff4d9;box-shadow:0 12px 30px rgba(58,31,61,.06)}.care-journey .step-card:nth-child(2){background:#fbe8e4;border-color:#ecd3d0}.care-journey .step-card:nth-child(3){background:#eee2fa;border-color:#e0ccec}.care-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px;color:#795285}.care-top svg{width:46px;height:46px}.care-journey .step-card b{margin:0;color:#8c672a;font-size:48px}.care-tag{font-size:10px;text-transform:uppercase;letter-spacing:.14em;font-weight:850;color:#6d526e}.care-journey .step-card h3{font:500 42px/1.1 var(--serif);color:var(--plum);margin:8px 0 12px}.care-journey .step-card p{font-size:15px;color:#59485c;margin:0 0 24px}.care-journey .step-card a{margin-top:auto;padding-top:16px;border-top:1px solid rgba(58,31,61,.16);font-size:13px;font-weight:850;text-decoration:none;color:var(--plum);display:flex;justify-content:space-between;gap:8px}.care-journey .step-card a:hover{text-decoration:underline}.care-journey .step-card a:focus-visible{outline:2px solid var(--plum);outline-offset:4px}
+@media(max-width:760px){.care-journey .journey-grid{grid-template-columns:1fr}.care-journey .step-card:last-child{grid-column:auto}.care-heading{margin-bottom:30px}.care-journey .step-card{padding:24px}.care-heading p{font-size:15px}}
+</style>
 </head>
 <body>
   <header class="site-header">
@@ -376,19 +382,16 @@
       </div>
     </section>
 
-    <section class="section journey">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="label">Uma jornada simples</div>
-          <div><h2>Você não precisa escolher tudo agora.</h2><p>Primeiro, receba. Depois, experimente. E só então decida se quer continuar.</p></div>
-        </div>
-        <div class="journey-grid">
-          <div class="step-card"><b>01</b><h3>Receba o Efeito Girassol.</h3><p>Preencha o formulário e receba o acesso ao e-book no seu e-mail.</p></div>
-          <div class="step-card"><b>02</b><h3>Solicite a sessão, se fizer sentido.</h3><p>Quem tiver interesse pode solicitar uma das 10 vagas da campanha.</p></div>
-          <div class="step-card"><b>03</b><h3>Faça parte da INSPIRA GENTE.</h3><p>Seja um dos 100 primeiros membros: R$ 12,00 no primeiro mês e R$ 37,00 por mês depois, com desconto vitalício.</p></div>
-        </div>
-      </div>
-    </section>
+    <section class="section journey care-journey" id="jornada">
+  <div class="wrap">
+    <div class="care-heading"><span class="label">Cultive o cuidado</span><h2>Ler para despertar.<br>Conversar para florescer.<br><em>Pertencer para crescer.</em></h2><p>Três experiências que se complementam em uma jornada de cuidado, autoconhecimento e desenvolvimento humano.</p></div>
+    <div class="journey-grid">
+      <article class="step-card"><div class="care-top"><b>01</b><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M24 13C18 8 10 8 5 11v26c7-3 13-2 19 3 6-5 12-6 19-3V11c-5-3-13-3-19 2v27"/><path d="M11 18c4-1 7 0 10 2m-10 5c4-1 7 0 10 2m6-7c3-2 6-3 10-2m-10 9c3-2 6-3 10-2"/></svg></div><span class="care-tag">Para despertar</span><h3>Leia.</h3><p>Desperte novas perspectivas com o e-book Efeito Girassol, gratuitamente.</p><a href="#presente-1">Receber meu e-book <span aria-hidden="true">→</span></a></article>
+      <article class="step-card"><div class="care-top"><b>02</b><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M35 21c0 8-7 14-16 14-3 0-5 0-7-1l-7 4 2-8c-3-3-4-6-4-9C3 13 10 7 19 7s16 6 16 14Z"/><path d="M36 15c6 2 9 7 9 12 0 4-2 7-5 9l2 6-7-3c-4 1-8 0-11-2M11 21h16"/></svg></div><span class="care-tag">Para florescer</span><h3>Converse.</h3><p>Experimente um espaço de escuta e acolhimento em uma sessão terapêutica gratuita de 40 minutos, limitada a 10 vagas.</p><a href="#presente-2">Conhecer a sessão <span aria-hidden="true">→</span></a></article>
+      <article class="step-card"><div class="care-top"><b>03</b><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="24" cy="12" r="6"/><circle cx="9" cy="21" r="5"/><circle cx="39" cy="21" r="5"/><path d="M13 40v-8a11 11 0 0 1 22 0v8M2 40v-7a7 7 0 0 1 9-7m35 14v-7a7 7 0 0 0-9-7"/></svg></div><span class="care-tag">Para crescer</span><h3>Pertença.</h3><p>Faça parte da Comunidade INSPIRA GENTE por <strong>R$ 12 no primeiro mês</strong> e R$ 37 mensais a partir do segundo, com desconto vitalício para os 100 primeiros membros.</p><a href="#presente-3">Conhecer a comunidade <span aria-hidden="true">→</span></a></article>
+    </div>
+  </div>
+</section>
 
     <section class="final">
       <div class="wrap">
