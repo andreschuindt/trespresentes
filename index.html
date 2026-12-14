@@ -247,6 +247,7 @@
 .care-journey .journey-grid{gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.care-journey .step-card{display:flex;flex-direction:column;min-width:0;padding:30px;border:1px solid #e9d9bd;border-radius:28px;background:#fff4d9;box-shadow:0 12px 30px rgba(58,31,61,.06)}.care-journey .step-card:nth-child(2){background:#fbe8e4;border-color:#ecd3d0}.care-journey .step-card:nth-child(3){background:#eee2fa;border-color:#e0ccec}.care-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px;color:#795285}.care-top svg{width:46px;height:46px}.care-journey .step-card b{margin:0;color:#8c672a;font-size:48px}.care-tag{font-size:10px;text-transform:uppercase;letter-spacing:.14em;font-weight:850;color:#6d526e}.care-journey .step-card h3{font:500 42px/1.1 var(--serif);color:var(--plum);margin:8px 0 12px}.care-journey .step-card p{font-size:15px;color:#59485c;margin:0 0 24px}.care-journey .step-card a{margin-top:auto;padding-top:16px;border-top:1px solid rgba(58,31,61,.16);font-size:13px;font-weight:850;text-decoration:none;color:var(--plum);display:flex;justify-content:space-between;gap:8px}.care-journey .step-card a:hover{text-decoration:underline}.care-journey .step-card a:focus-visible{outline:2px solid var(--plum);outline-offset:4px}
 @media(max-width:760px){.care-journey .journey-grid{grid-template-columns:1fr}.care-journey .step-card:last-child{grid-column:auto}.care-heading{margin-bottom:30px}.care-journey .step-card{padding:24px}.care-heading p{font-size:15px}}
 </style>
+<style id="inspira-showcase-style">.inspira-showcase .wrap{position:relative}.inspira-showcase h2{max-width:920px;font-size:clamp(44px,6.2vw,78px);line-height:1.04}.inspira-showcase h2 em{color:#ffd976;font-style:normal}.inspira-showcase p{max-width:760px;font-size:17px;line-height:1.75}.inspira-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:900px;margin:38px auto 0;text-align:left}.inspira-link{display:flex;flex-direction:column;gap:12px;padding:30px;border:1px solid rgba(255,255,255,.18);border-radius:26px;background:rgba(255,255,255,.07);text-decoration:none;color:#eee1ef;transition:transform .2s,background .2s}.inspira-link:hover{transform:translateY(-3px);background:rgba(255,255,255,.12)}.inspira-link:focus-visible{outline:3px solid #ffd976;outline-offset:4px}.inspira-kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#ffd976}.inspira-link strong{font:500 clamp(28px,3vw,40px)/1.1 var(--serif);color:white}.inspira-link>span:not(.inspira-kicker):not(.inspira-link-cta){font-size:15px;line-height:1.6}.inspira-link-cta{display:flex;justify-content:space-between;gap:10px;margin-top:auto;padding:15px 18px;background:#f4be3f;color:#2b1830;border-radius:14px;font-size:14px;font-weight:850}.inspira-link:nth-child(2) .inspira-link-cta{background:#ead8ed}@media(max-width:680px){.inspira-links{grid-template-columns:1fr;gap:12px;margin-top:26px}.inspira-link{padding:23px}.inspira-showcase p{font-size:15px}}</style>
 </head>
 <body>
   <header class="site-header">
@@ -393,14 +394,10 @@
   </div>
 </section>
 
-    <section class="final">
-      <div class="wrap">
-        <div class="label">Seus três presentes estão esperando</div>
-        <h2>Abra o primeiro. O próximo passo pode vir depois.</h2>
-        <p>Comece pelo e-book. Se quiser conversar, solicite uma vaga. Se quiser continuar, conheça a condição especial dos 100 primeiros membros da Comunidade INSPIRA GENTE.</p>
-        <a class="btn btn-gold" href="#presente-1">Receber meus 3 presentes <span>→</span></a>
-      </div>
-    </section>
+    <section class="final inspira-showcase" id="inspira-gente" aria-labelledby="inspira-title">
+<div class="wrap"><div class="label">Conheça o Projeto Inspira Gente</div><h2 id="inspira-title">Cuidar de si também é uma forma de <em>florescer.</em></h2><p>O INSPIRA GENTE é um projeto de desenvolvimento humano que reúne experiências de aprendizagem, autoconhecimento e cuidado emocional. Um convite para cultivar uma vida com mais consciência, significado e conexão.</p>
+<div class="inspira-links"><a class="inspira-link" href="https://inspiragente.vercel.app/" target="_blank" rel="noopener"><span class="inspira-kicker">01 · Conheça o projeto</span><strong>Site oficial</strong><span>Descubra nosso propósito, nossas iniciativas e possibilidades de cuidado.</span><span class="inspira-link-cta">Conhecer o Inspira Gente <span aria-hidden="true">↗</span></span></a><a class="inspira-link" href="https://inspiragente.greenn.club/vitrine" target="_blank" rel="noopener"><span class="inspira-kicker">02 · Explore a plataforma</span><strong>Vitrine de conteúdos</strong><span>Explore cursos, jornadas e experiências de desenvolvimento pessoal.</span><span class="inspira-link-cta">Explorar a vitrine <span aria-hidden="true">↗</span></span></a></div>
+</div></section>
 
     <section class="faq">
       <div class="wrap faq-inner">
