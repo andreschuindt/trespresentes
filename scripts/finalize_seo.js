@@ -2,9 +2,9 @@ const fs = require('fs');
 
 const INDEX_PATH = 'index.html';
 const SITE_URL = 'https://trespresentes.vercel.app/';
-const TITLE = 'Você ganhou 3 presentes incríveis! | Projeto INSPIRA';
-const DESCRIPTION = 'Receba três presentes do Projeto INSPIRA: o e-book Efeito Girassol, uma sessão terapêutica gratuita de 40 minutos e R$ 10 de desconto na Comunidade INSPIRA.';
-const SOCIAL_IMAGE = 'https://trespresentes.vercel.app/og/tres-presentes-1200-v20260831-04.jpg?v=20260831-04';
+const TITLE = 'Você ganhou 3 presentes incríveis! | Projeto Inspira Gente';
+const DESCRIPTION = 'Receba o e-book Efeito Girassol, solicite uma sessão terapêutica gratuita e conheça a oferta da INSPIRA GENTE: R$ 12 no primeiro mês e R$ 37/mês depois, para os 100 primeiros membros.';
+const SOCIAL_IMAGE = 'https://trespresentes.vercel.app/og/tres-presentes-oferta-inspira.jpg?v=20261213';
 
 if (!fs.existsSync(INDEX_PATH)) {
   throw new Error(`Arquivo ${INDEX_PATH} não encontrado.`);
@@ -34,7 +34,7 @@ replaceOrInsertMeta('description', DESCRIPTION);
 replaceOrInsertMeta('robots', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
 replaceOrInsertMeta('googlebot', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
 replaceOrInsertMeta('bingbot', 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');
-replaceOrInsertMeta('author', 'Projeto INSPIRA');
+replaceOrInsertMeta('author', 'Projeto Inspira Gente');
 
 // 2) Open Graph e Twitter coerentes com a página pública.
 replaceOrInsertProperty('og:title', TITLE);
@@ -42,12 +42,12 @@ replaceOrInsertProperty('og:description', DESCRIPTION);
 replaceOrInsertProperty('og:url', SITE_URL);
 replaceOrInsertProperty('og:locale', 'pt_BR');
 replaceOrInsertProperty('og:type', 'website');
-replaceOrInsertProperty('og:site_name', 'Três Presentes · Projeto INSPIRA');
+replaceOrInsertProperty('og:site_name', 'Três Presentes · Projeto Inspira Gente');
 replaceOrInsertMeta('twitter:card', 'summary_large_image');
 replaceOrInsertMeta('twitter:title', TITLE);
 replaceOrInsertMeta('twitter:description', DESCRIPTION);
 replaceOrInsertMeta('twitter:image', SOCIAL_IMAGE);
-replaceOrInsertMeta('twitter:image:alt', 'Você ganhou três presentes: um e-book, uma sessão terapêutica de 40 minutos e um convite para a Comunidade INSPIRA.');
+replaceOrInsertMeta('twitter:image:alt', 'Três presentes: e-book Efeito Girassol, sessão terapêutica gratuita de 40 minutos e oferta para os 100 primeiros membros da INSPIRA GENTE.');
 
 // 3) Canonical e hreflang válidos.
 if (/<link\s+rel=["']canonical["'][^>]*>/i.test(html)) {
@@ -76,7 +76,7 @@ const schema = {
       '@type': 'WebSite',
       '@id': `${SITE_URL}#website`,
       url: SITE_URL,
-      name: 'Três Presentes · Projeto INSPIRA',
+      name: 'Três Presentes · Projeto Inspira Gente',
       inLanguage: 'pt-BR'
     },
     {
@@ -93,7 +93,7 @@ const schema = {
         width: 1200,
         height: 1200
       },
-      about: { '@type': 'Thing', name: 'Projeto INSPIRA' }
+      about: { '@type': 'Thing', name: 'Projeto Inspira Gente' }
     }
   ]
 };
