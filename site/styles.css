@@ -27,12 +27,25 @@
 @media(max-width:680px){.values,.way-grid{grid-template-columns:1fr}.value-img{height:230px}.way{min-height:0}.way-img{height:250px}.way-body{min-height:300px}.way-body h3{font-size:34px}}
 
 /* Selo hero Gente Brincante */
-.hero-visual .sticker.seal{position:absolute;z-index:8;left:-58px;bottom:20px;width:184px;height:184px;border:8px solid var(--green);border-radius:50%;background:var(--yellow);box-shadow:0 12px 0 rgba(23,60,50,.12),0 18px 30px rgba(23,60,50,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--green);overflow:visible;transform-origin:50% 55%;animation:sealFloat 4.2s ease-in-out infinite;will-change:transform}
-.hero-visual:hover .sticker.seal{animation-play-state:paused;transform:rotate(-2deg) scale(1.06)}
-@media(max-width:950px){.hero-visual .sticker.seal{left:-18px;bottom:18px;width:170px;height:170px}}
-@media(max-width:680px){.hero-visual .sticker.seal{left:-5px;bottom:12px;width:145px;height:145px}}
+.hero-visual .hero-visual:hover @media(max-width:950px){.hero-visual }
+@media(max-width:680px){.hero-visual }
 
 @keyframes sealFloat{0%,100%{transform:translateY(0) rotate(-7deg) scale(1)}50%{transform:translateY(-10px) rotate(-3deg) scale(1.025)}}
-@media(prefers-reduced-motion:reduce){.sticker.seal{animation:none;transform:rotate(-7deg)}}
+@media(prefers-reduced-motion:reduce){}
 
-.sticker.seal:before,.sticker.seal:after{content:"";position:absolute;inset:-15px;border:4px dashed var(--orange);border-radius:50%;pointer-events:none}.sticker.seal:after{inset:8px;border:2px solid rgba(23,60,50,.22)}.seal-kicker{font-size:14px;font-weight:900;letter-spacing:3px;margin-bottom:3px}.sticker.seal strong{font-family:Fraunces,Georgia,serif;font-size:25px;line-height:.92;letter-spacing:-1px}.seal-people{font-size:13px;letter-spacing:1px;margin-top:8px;color:var(--orange)}.seal-note{font-size:8px;font-weight:900;letter-spacing:1.3px;margin-top:5px}.seal-rays{position:absolute;right:15px;top:14px;font-size:20px;color:var(--orange);animation:sealSpark 2s ease-in-out infinite}@keyframes sealSpark{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(20deg) scale(1.25)}}
+50%{transform:rotate(20deg) scale(1.25)}}
+
+/* Selo original Gente Brincante */
+.seal-live{
+  position:absolute; z-index:8; left:-58px; bottom:20px;
+  width:190px; height:190px; object-fit:contain; display:block;
+  border:0; background:transparent; box-shadow:none;
+  filter:drop-shadow(0 14px 18px rgba(23,60,50,.22));
+  transform-origin:50% 55%;
+  animation:sealFloat 4.2s ease-in-out infinite;
+  will-change:transform;
+}
+.hero-visual:hover .seal-live{animation-play-state:paused;transform:rotate(-2deg) scale(1.06)}
+@media(max-width:950px){.seal-live{left:-18px;bottom:18px;width:170px;height:170px}}
+@media(max-width:680px){.seal-live{left:-5px;bottom:12px;width:145px;height:145px}}
+@media(prefers-reduced-motion:reduce){.seal-live{animation:none;transform:rotate(-7deg)}}
