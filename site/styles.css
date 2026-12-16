@@ -25,3 +25,9 @@
 .way-body.w1{background:var(--yellow)}.way-body.w2{background:var(--blue)}.way-body.w3{background:var(--pink)}.way-body.w4{background:var(--lime)}
 @media(max-width:950px){.values{grid-template-columns:1fr 1fr}.way{min-height:540px}}
 @media(max-width:680px){.values,.way-grid{grid-template-columns:1fr}.value-img{height:230px}.way{min-height:0}.way-img{height:250px}.way-body{min-height:300px}.way-body h3{font-size:34px}}
+
+/* Selo hero Gente Brincante */
+.hero-visual .sticker.seal{position:absolute;z-index:8;left:-58px;bottom:20px;width:190px;height:190px;object-fit:contain;border-radius:0;box-shadow:none;transform:rotate(-7deg);filter:drop-shadow(0 14px 18px rgba(23,60,50,.22));transition:transform .25s ease}
+.hero-visual:hover .sticker.seal{transform:rotate(-3deg) scale(1.035)}
+@media(max-width:950px){.hero-visual .sticker.seal{left:-18px;bottom:18px;width:170px;height:170px}}
+@media(max-width:680px){.hero-visual .sticker.seal{left:-5px;bottom:12px;width:145px;height:145px}}
